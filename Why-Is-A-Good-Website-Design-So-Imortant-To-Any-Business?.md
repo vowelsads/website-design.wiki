@@ -2,19 +2,34 @@ After several months of hardwork to start a new venture, an entrepreneur fulfils
 
 Let’s discuss the importance of website designing and its impact on our business.
 
-First Impressions Lasts Forever-
+## First Impressions Lasts Forever-
+
 That’s true in case of website also. Today when people are more diverted to digital media like never before especially in the lockdown, they are finding spending time on the internet as the only means for entertainment as well as shopping. The internet has also become all the more accessible to people. So, if they happen to browse through your website and if its not appealing or eye- catching in the first few seconds itself, then you lose the battle. With shortening attention span of masses, it snow all the more necessary to make your visual identity extremely good looking. It ought to be clutter – free and eye – pleasing enough to hold the attention of the internet user.
-Aids In Search Engine Optimisation Strategy-
+
+## Aids In Search Engine Optimisation Strategy-
+
 Another reason why website design and development is important is it will help in appearing at the top of Search Engine Result Pages (SERP). Today companies would do anything to appear at the beginning of the search results. Apart from the regular aspects of image optimisation, relevant keywords, title and linking all has an impact on search engine will crawl up to look you up and index your website. There are various technical aspects to it hence will be better handled by efficient web design agencies.
-Helps Increase Sales
+
+## Helps Increase Sales
+
 Website is designed by a business keeping in mind the sole objective that it would ultimately leads to prosperity and increase in sales. And this can be achieved once the website is attractive enough, secondly, crawls up enough to appear at the top on the result pages. Adding to that, ease of operating the website has to be there. With the physical movement being restricted and more and more people from Tier 1 cities are migrating to online usage as it saves time and helps achieve Work- Life balance. Getting customers through social media campaigns and handles is one thing and retaining them is another. Following from here, its on the efficacy of the website designers and mangers to keep and maintain a track of the website users and their activities after the online sales. The skill is to capture and manage the entire data efficiently which can be retained for further offerings so that the customer basket is not lost or washed away in the online traffic.
-Establishes Credibility And Builds Trust
+
+## Establishes Credibility And Builds Trust
+
 Lately, the stress on website designing has been profound. The reason is that visibility matters. Irrespective, of the stream of business whether you are a nut and bolt shop or an online store of sophisticated apparels or jewellery, you are expected to have a website presence. Any sort of website that is less than best would not do. There is a need to be correct, concise, and articulate about the website of your organisation that represents your brand image has to be well thought of.  The content and ease of operation of the website coupled with its attractiveness enough o catch the attention of the user is the main criteria of website making. Along with it, these days people directly relate credibility and authenticity with your presence in the web world i.e. website.  It is considered as something that evokes trust and faith in the customer upon seeing your website. Therefore, caution must be taken that it represents you, your brand values, image, mission, vision and entire persona well. For the said purpose which seems like a daunting task, one brand must invest in a professional website designing agency that can take care of all the hassles and yield a comprehensive and splendid piece in the form of your website.
-Better Communication- 
+
+## Better Communication- 
+
 A website gives the reach and enables your customers you to reach you at any given point. You can be in touch with your clients on real time basis. A website gives your clients a sense of trust and authenticity about you and your existence in the times of fake and duplicate brands floating around. A website allows live chat, 24/7 customer support. A dedicated team of professionals is available at the disposal to capture and work and manage the hits on the websites and convert the leads into sales. Also, keep the existing customers gainfully engaged with your website. All this personal touch is not available on third party websites. 
-Create A Cohesive Brand Identity
+
+## Create A Cohesive Brand Identity
+
 By now we have understood how a website is important and what all a good and wholesome website does to a brand. Now is the time to understand the qualifying criteria to make a wonderful website. The requisite components are – logo, packaging, social media handles, digital assets, product range, about your company, your history, your contact details, your events, your achievements, awards, etc. All these components are unskippable and also it adds to it that the website needs to be eye- pleasing and visually pleasurable and catchy. It totally depends on what our target audience is or what is our brand targeting and who is it that we want to reach out to. If our products are for kids then, website needs to be in accordance with bright and playful colours etc. If my product is for adults then the website can reflect elegance and decency. At the same time, being very attractive and topping the search engine’s result page. All these combined create a cohesive brand identity. All the aspects when they are in line, speak the same language of brand identity and give the desired brand recognition. 
-Conclusion-
-Having understood the importance and significance of why a good website design is so important, now its time to approach a creative agency that knows and does its job efficiently. At Vowels, you are sure to get a nice and attractive and comprehensive website that covers it all and is equally aesthetically pleasing at the same time.
-A branding agency A name to reckon is VOWELS. Vowels specialise in brand presentation, corporate presentation, logo designing, website designing, packaging designing, refreshed messaging, complete brand makeover, brand consultancy, strategy, brand guideline, CI manual. 
+
+## Conclusion-
+
+Having understood the importance and significance of why a good [website design](https://vowels.ae/services/web-experience/) is so important, now its time to approach a [creative agency](https://vowels.ae/) that knows and does its job efficiently. At [Vowels](https://vowels.ae/), you are sure to get a nice and attractive and comprehensive website that covers it all and is equally aesthetically pleasing at the same time.
+
+A branding agency A name to reckon is [Vowels](https://vowels.ae/). Vowels specialise in brand presentation, corporate presentation, logo designing, website designing, packaging designing, refreshed messaging, complete brand makeover, brand consultancy, strategy, brand guideline, CI manual. 
+
 Vowels also caters to countries like India, USA, Qatar, Oman, Bahrain, Kuwait, Saudi Arabia and UAE and extend the branding solutions to all your branding woes.
